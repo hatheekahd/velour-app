@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "1019530712485",
+    "project_id": "velour-46e44",
+    "storage_bucket": "velour-46e44.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1019530712485:android:2b0b7fc1aa60a7513c444c",
+        "android_client_info": {
+          "package_name": "com.example.velour"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1019530712485-5dltjmr7i1ertp9ca63euqq17dbd1ncb.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.velour",
+            "certificate_hash": "eb5b94173094295dcf977bc9d808f08a319f308e"
+          }
+        },
+        {
+          "client_id": "1019530712485-3drj3ub6elv6jm50fpq721nkhp8s5emn.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyApPifaI5Vepwze-mOEXyVatM902UbxoQ8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1019530712485-3drj3ub6elv6jm50fpq721nkhp8s5emn.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1019530712485-umeepgkgff51s6f4hsucv0vd0fgav42b.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.velour"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
