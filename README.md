@@ -99,3 +99,4 @@ cupertino_icons: ^1.0.6 # iOS-style icons
 - Product images are loaded from Unsplash (requires internet).
 - Cart state is managed at `HomeScreen` level and passed down via callbacks.
 - To connect a real backend, replace `sampleProducts` in `models/product.dart`.
+"# velour-app" 
